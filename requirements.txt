@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+
+
+# Update the loading implementation, in this so that one polDoc click does not trigger loading in all the pol docs. Each should have seperate loading state.
